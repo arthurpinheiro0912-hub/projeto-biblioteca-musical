@@ -1,2 +1,10 @@
 # Projeto Biblioteca Musical
-Trabalho escolar com o objetivo de manipular um arquivos csv em python, mais especificamente uma Biblioteca Musical que você pode adicionar músicas, remover músicas, criar sua própria playlist, etc 
+## Resumo:
+Projeto para um trabalho escolar com o objetivo de manipular arquivos csv com python, mais especificamente uma Biblioteca que contem 50 músicas ja cadastradas
+## Principais Funções:
+* Listar músicas
+* Adicionar música
+* Remover música
+* Playlists
+## Como usar?
+Va ate a pasta `main.py` e execute
