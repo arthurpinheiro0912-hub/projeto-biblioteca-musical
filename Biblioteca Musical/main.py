@@ -5,9 +5,10 @@ from colorama import Fore, init
 init(autoreset=True)
 
 def main():
-    biblioteca = 'biblioteca.csv'
+    biblioteca = os.path.join(os.path.dirname(__file__), "biblioteca.csv")
     dados = lib.lerbiblioteca(biblioteca)
-    playlists = 'playlists.csv'
+
+    playlists = os.path.join(os.path.dirname(__file__), "playlists.csv")
     dados_playlist = lib.lerplaylists(playlists)
 
     while True:
